@@ -70,7 +70,7 @@
                             />
                             <field name="description" colspan="4" nolabel="1" />
                         </page>
-                        <page string="Follow Up" groups="base.group_user">
+                        <page string="Corrective Actions" groups="base.group_user">
                             <group colspan="2" col="2" groups="base.group_no_one">
                                 <separator colspan="2" string="Dates" />
                                 <field name="create_date" />

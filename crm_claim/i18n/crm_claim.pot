@@ -248,6 +248,11 @@ msgid "Corrective Action"
 msgstr ""
 
 #. module: crm_claim
+#: model_terms:ir.ui.view,arch_db:crm_claim.crm_case_claims_form_view
+msgid "Corrective Actions"
+msgstr ""
+
+#. module: crm_claim
 #: model:ir.model.fields,field_description:crm_claim.field_crm_claim_report__create_date
 msgid "Create Date"
 msgstr ""
@@ -336,11 +341,6 @@ msgstr ""
 #. module: crm_claim
 #: model:crm.claim.category,name:crm_claim.categ_claim1
 msgid "Factual Claims"
-msgstr ""
-
-#. module: crm_claim
-#: model_terms:ir.ui.view,arch_db:crm_claim.crm_case_claims_form_view
-msgid "Follow Up"
 msgstr ""
 
 #. module: crm_claim

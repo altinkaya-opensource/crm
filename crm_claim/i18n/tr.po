@@ -251,6 +251,11 @@ msgid "Corrective Action"
 msgstr "Düzeltici Aksiyon"
 
 #. module: crm_claim
+#: model_terms:ir.ui.view,arch_db:crm_claim.crm_case_claims_form_view
+msgid "Corrective Actions"
+msgstr "Düzeltici Faaliyetler"
+
+#. module: crm_claim
 #: model:ir.model.fields,field_description:crm_claim.field_crm_claim_report__create_date
 msgid "Create Date"
 msgstr "Oluşturulma Tarihi"
@@ -340,11 +345,6 @@ msgstr "Gelişmiş Filtreler..."
 #: model:crm.claim.category,name:crm_claim.categ_claim1
 msgid "Factual Claims"
 msgstr "Gerçek Şikayetler"
-
-#. module: crm_claim
-#: model_terms:ir.ui.view,arch_db:crm_claim.crm_case_claims_form_view
-msgid "Follow Up"
-msgstr "Şikayet Takibi"
 
 #. module: crm_claim
 #: model:ir.model.fields,field_description:crm_claim.field_crm_claim__message_follower_ids
